@@ -1,0 +1,18 @@
+karisiklik M1 (satir gercek E/O/G, sutun bulunan E/O/G): [[13, 3, 2], [5, 13, 0], [3, 4, 11]]
+karisiklik M2 (satir gercek E/O/G, sutun bulunan E/O/G): [[12, 3, 3], [4, 11, 3], [5, 1, 12]]
+karisiklik M3 (satir gercek E/O/G, sutun bulunan E/O/G): [[15, 3, 0], [4, 10, 4], [4, 3, 11]]
+karisiklik M4 (satir gercek E/O/G, sutun bulunan E/O/G): [[13, 4, 1], [7, 11, 0], [4, 4, 10]]
+dort olcu ayni tarihi verirse: 29/54 durum, dogru 0.83; en az uc olcu ayni: (45, 0.73)
+GERCEK ARAZI M1, butun gecerli (114): en yakin 8 U49(E) 0.49, U20(G) 0.68, U60(E) 0.72, U20c(G) 0.75, U25E(E) 0.85, U41G(G) 0.95, U27E(E) 1.03, U03(G) 1.07 | tarih basina en iyi E 0.49, G 0.68, O 1.09
+GERCEK ARAZI M1, yalniz 54 esli kosu: en yakin 8 U49(E) 0.49, U20(G) 0.68, U60(E) 0.72, U25E(E) 0.85, U41G(G) 0.95, U27E(E) 1.03, U03(G) 1.07, U54O(O) 1.09 | tarih basina en iyi E 0.49, G 0.68, O 1.09
+   ikizlerin en yakin adaya uzakligi: ortanca 0.38, %95 0.77; gercek arazinin en iyisi 0.49
+GERCEK ARAZI M2, butun gecerli (114): en yakin 8 U10E(E) 0.25, U49(E) 0.28, U60(E) 0.29, U41G(G) 0.32, U03(G) 0.34, U49c(E) 0.36, U33E(E) 0.37, U20(G) 0.39 | tarih basina en iyi E 0.25, G 0.32, O 0.40
+GERCEK ARAZI M2, yalniz 54 esli kosu: en yakin 8 U10E(E) 0.25, U49(E) 0.28, U60(E) 0.29, U41G(G) 0.32, U03(G) 0.34, U33E(E) 0.37, U20(G) 0.39, U69O(O) 0.40 | tarih basina en iyi E 0.25, G 0.32, O 0.40
+   ikizlerin en yakin adaya uzakligi: ortanca 0.18, %95 0.52; gercek arazinin en iyisi 0.25
+GERCEK ARAZI M3, butun gecerli (114): en yakin 8 U41G(G) 59.81, U49c(E) 60.80, U03c(G) 65.25, U58c(E) 65.81, U20(G) 66.67, U60c(E) 66.78, U71O(O) 67.61, U20O(O) 68.13 | tarih basina en iyi E 60.80, G 59.81, O 67.61
+GERCEK ARAZI M3, yalniz 54 esli kosu: en yakin 8 U41G(G) 59.81, U20(G) 66.67, U71O(O) 67.61, U20O(O) 68.13, U69O(O) 68.81, U54O(O) 71.94, U49(E) 72.24, U03(G) 72.72 | tarih basina en iyi E 72.24, G 59.81, O 67.61
+   ikizlerin en yakin adaya uzakligi: ortanca 23.29, %95 50.80; gercek arazinin en iyisi 59.81
+GERCEK ARAZI M4, butun gecerli (114): en yakin 8 U41G(G) 32.75, U60c(E) 36.16, U58c(E) 37.26, U49c(E) 38.53, U03c(G) 39.98, U69O(O) 45.87, U03(G) 47.62, U49(E) 50.01 | tarih basina en iyi E 36.16, G 32.75, O 45.87
+GERCEK ARAZI M4, yalniz 54 esli kosu: en yakin 8 U41G(G) 32.75, U69O(O) 45.87, U03(G) 47.62, U49(E) 50.01, U58(E) 51.39, U20(G) 52.23, U71O(O) 52.53, U60(E) 53.59 | tarih basina en iyi E 50.01, G 32.75, O 45.87
+   ikizlerin en yakin adaya uzakligi: ortanca 21.82, %95 64.28; gercek arazinin en iyisi 32.75
+gercek araziye 4/5: [('U20', 4, 2, 4), ('U49', 4, 3, 3), ('U60', 4, 3, 2), ('U20c', 4, 4, 1)] | kuzeyde en cok 4 guneyde en cok 4

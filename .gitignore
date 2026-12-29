@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.npy
+data/asama9/g15/girdi20.npz
+data/asama9/g15/girdi9.npz
+!data/asama10/hacim/cekilis.npy
+output/

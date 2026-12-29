@@ -1,0 +1,23 @@
+1 IKIZ: dogru 34/70; tarih etiketi karistirilinca ortalama 0.32, %95 0.44, p 0.0150
+   sinif basina: {'E': '10/23', 'O': '9/23', 'G': '15/24'} | O ile G birlestirilirse 0.66
+   rastgele 8 uyede uc tarihin de bulunma olasiligi 0.906
+2 TARIH, LDA (kuculturmeli), 5 olcu, butun alan: dogru 0.41
+2 TARIH, LDA (kuculturmeli), 15 olcu, butun + iki yari: dogru 0.39
+2 TARIH, rastgele orman, 5 olcu, butun alan: dogru 0.49
+2 TARIH, rastgele orman, 15 olcu, butun + iki yari: dogru 0.43
+3 gecen olcut en cok: kuzey 3 ['U49', 'U54', 'U60'] | guney 4 ['U20', 'U33']
+   B1 - B2 Spearman -0.997 | B1 - B5 0.881
+4 K_tuf ortancasi (1e-6): sabit 3.45 coken 2.1
+   guneyde azalma tarih basina: [-62, -80, -83]
+   oteki ayarlar sabit tutulunca (log dogrusal) azalma -46% [-54, -37]; R2 0.94
+5 vadi yeri verilmeyince alcalma degisimi %: {'U49R1': -23.0, 'U49R2': -22.0, 'U20R1': -7.0, 'U20R2': -5.0, 'U60R1': -20.0, 'U60R2': -20.0}
+6 GIZLEME (ilk 300 disk): en uzak hucre 3733.630940518894 m; {'>= 1500': (47532, 150), '>= 2000': (22431, 150), '>= 2250': (14394, 78), '>= 2500': (8575, 77), '>= 2750': (3450, 76)} (hucre, disk)
+   denetim disklerinin en yakin ilk diske uzakligi: ortanca 447 m, en cok 1400 m (ilinti uzunlugu 3 939 m)
+7 YENI ALAN esik 10 m, n 6715: egim -0.03 [-0.11, +0.04] | rolyef +0.07 [+0.02, +0.11]
+7 YENI ALAN esik 20 m, n 4763: egim -0.42 [-0.53, -0.31] | rolyef -0.22 [-0.29, -0.16]
+7 YENI ALAN esik 30 m, n 3689: egim -0.70 [-0.86, -0.56] | rolyef -0.49 [-0.60, -0.39]
+7 YENI ALAN esik 40 m, n 3093: egim -0.86 [-1.08, -0.66] | rolyef -0.67 [-0.83, -0.53]
+7 YENI ALAN esik 60 m, n 2519: egim -0.83 [-1.12, -0.56] | rolyef -0.81 [-1.05, -0.57]
+   blok 2 km (168 blok): egim [-0.58, -0.28] | rolyef [-0.33, -0.14]
+   blok 5 km (47 blok): egim [-0.68, -0.19] | rolyef [-0.39, -0.10]
+   yalniz asinmis pencerelerle ogrenilirse [-1.36, -0.75]

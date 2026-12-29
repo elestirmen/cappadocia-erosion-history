@@ -1,0 +1,46 @@
+ASAMA 7b GENIS ALAN SINAMASI (protokol OKUBENI 0)
+
+ON KOSUL (Asama 3 analiz pencereleri)
+  K1 egim ortancasi   r 0.917  ortalama fark -2.142  gecti
+  K1 log rolyef       r 0.947  ortalama fark -0.164  gecti
+  K1 hipsometri       r 0.904  ortalama fark -0.007  gecti
+  K1 duz tepe         r 0.997  ortalama fark -0.003  gecti
+  K1 duz taban        r 0.931  ortalama fark +0.018  gecti
+  K2 D2: ortanca fark -0.0 m, ortanca mutlak fark 4.3 m, r 0.994  gecti
+
+EGITIM 1380 pencere (D2 >= 20: 1043); SINAMA (IHA'dan >= 1 km, guvenli zarf) 15624 pencere = 625 km2, asinmis 7602
+  kume x asinmis: ana 4763, diger 2261, karsi 578
+  ana kume birimleri: plp 2163, m3p 1963, m3plp 633, karisik 3, Qp 1
+  D2 ana p10/50/90 24/66/265; egitim asinmis 58/187/269
+
+SINAMA, beceri [%95] (r = tahmin - gozlem ilintisi); egitim Damsa guney + Karlik
+  egim ortancasi
+    ANA -0.42 [-0.53, -0.31] r +0.17 | lav / eski kaya -1.34 [-1.71, -0.93] | fark +0.92 [+0.50, +1.31]
+    pafta: K33-c2 -0.13 (n 488), K33-c3 +0.05 (n 306), K33-c4 -1.78 (n 457), K34-d4 -0.78 (n 378), L33-b1 -0.54 (n 832), L33-b2 -0.06 (n 515), L33-b3 +0.10 (n 781), L34-a1 -1.36 (n 969)  -> 2/8 > 0
+    kendi icinde tavan (CV R2) +0.21 | yerel rolyef ile -0.36 | mutlak kot ile -0.79 | plato dahil +0.38
+  log rolyef
+    ANA -0.22 [-0.29, -0.16] r +0.15 | lav / eski kaya -0.83 [-1.20, -0.50] | fark +0.61 [+0.28, +0.99]
+    pafta: K33-c2 -0.60 (n 488), K33-c3 -0.13 (n 306), K33-c4 -1.43 (n 457), K34-d4 -0.48 (n 378), L33-b1 -0.20 (n 832), L33-b2 -0.00 (n 515), L33-b3 +0.05 (n 781), L34-a1 -1.12 (n 969)  -> 1/8 > 0
+    kendi icinde tavan (CV R2) +0.31 | yerel rolyef ile -0.11 | mutlak kot ile -0.58 | plato dahil +0.32
+  hipsometri
+    ANA -0.33 [-0.42, -0.24] r +0.05 | lav / eski kaya -0.04 [-0.23, +0.09] | fark -0.29 [-0.45, -0.09]
+    pafta: K33-c2 -0.20 (n 488), K33-c3 -0.14 (n 306), K33-c4 -0.51 (n 457), K34-d4 +0.18 (n 378), L33-b1 -0.99 (n 832), L33-b2 -0.32 (n 515), L33-b3 -0.12 (n 781), L34-a1 -0.13 (n 969)  -> 1/8 > 0
+    kendi icinde tavan (CV R2) +0.00 | yerel rolyef ile -0.29 | mutlak kot ile -0.24 | plato dahil -0.05
+  duz tepe
+    ANA -3.23 [-6.31, -1.89] r +0.06 | lav / eski kaya -1.42 [-3.49, -0.69] | fark -1.81 [-5.06, +0.56]
+    pafta: K33-c2 -1.30 (n 488), K33-c3 -5.03 (n 306), K33-c4 -2.32 (n 457), K34-d4 +0.16 (n 378), L33-b1 -24.19 (n 832), L33-b2 -7.88 (n 515), L33-b3 -9.23 (n 781), L34-a1 -3.66 (n 969)  -> 1/8 > 0
+    kendi icinde tavan (CV R2) -0.01 | yerel rolyef ile -3.33 | mutlak kot ile -1.75 | plato dahil -0.25
+  duz taban
+    ANA -0.47 [-0.56, -0.38] r -0.11 | lav / eski kaya +0.55 [+0.32, +0.77] | fark -1.02 [-1.27, -0.78]
+    pafta: K33-c2 -3.34 (n 488), K33-c3 -0.07 (n 306), K33-c4 -0.07 (n 457), K34-d4 +0.16 (n 378), L33-b1 -0.46 (n 832), L33-b2 -0.46 (n 515), L33-b3 -0.40 (n 781), L34-a1 -0.62 (n 969)  -> 1/8 > 0
+    kendi icinde tavan (CV R2) +0.07 | yerel rolyef ile -0.30 | mutlak kot ile -0.46 | plato dahil -0.30
+
+YONTEM DENETIMI: Asama 3 bolge disarida sinamasinin GLO-30 ile yinelenmesi (butun D2, taban egitim ortalamasi)
+  egim ortancasi   Damsa_guney +0.29 | Karlik +0.17 | Bati -0.11
+  log rolyef       Damsa_guney +0.15 | Karlik +0.07 | Bati -0.61
+  hipsometri       Damsa_guney +0.42 | Karlik +0.18 | Bati -0.15
+  duz tepe         Damsa_guney +0.70 | Karlik +0.64 | Bati +0.62
+  duz taban        Damsa_guney +0.02 | Karlik +0.24 | Bati -3.90
+
+HUKUM: TASINMIYOR
+HIPOTEZ KARSITLIGI (kapakli ignimbirit > lav / eski kaya): DESTEKLENDI

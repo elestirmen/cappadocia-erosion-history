@@ -1,0 +1,19 @@
+gecerli uye 70 / 72
+B1 karari gercek alcalmanin belirsizligiyle degisen uye: butun 1 (U33), kuzey 1 (U05), guney 5 (U25 U33 U51 U52 U55)
+S1 (merkez): URETMIYOR | 5/5 uye 0 [], iki yari kosuluyla 0 []
+S1 (en temkinli B1 okumasi): URETMIYOR | 5/5 uye 0 [], iki yari kosuluyla 0 []
+S1 (en hosgorulu B1 okumasi): URETMIYOR | 5/5 uye 0 [], iki yari kosuluyla 0 []
+   gecen olcut sayisi dagilimi (0-5): butun 25/36/6/0/3/0; kuzey 43/19/5/3/0/0; guney 39/15/7/7/2/0; iki yarida da >= 4: 0
+S2 secim kuzey -> U60 (E, sabit; 3/5, sapma 0.91); guney: 2/5, sapma 1.21, sira 8 / 70
+S2 secim guney -> U33 (O, sabit; 4/5, sapma 0.68); kuzey: 1/5, sapma 2.04, sira 13 / 70
+S2 HUKUM: YON BILGISI VAR | sapma(kuzey) - sapma(guney) Spearman 0.48 [0.25, 0.68]
+S3a ikiz: tarih dogru 34/70 = 0.49 (Wilson alt 0.37; sans 0,33) -> tutuyor; ova 42/70 = 0.60 (alt 0.48; sans 0,50); K_tuf 0.66; oran_kapak 0.12; esik_kapak -0.03; E_tuf 0.31; yamac_esik -0.03; yayinim_kat 0.47
+S3b en iyi 8: U49 (E, sabit, 4/5, 0.49), U20 (G, coken, 4/5, 0.68), U60 (E, sabit, 4/5, 0.72), U03 (G, sabit, 2/5, 1.07), U33 (O, sabit, 2/5, 1.18), U05 (G, sabit, 2/5, 1.22), U41 (O, coken, 1/5, 1.23), U58 (E, sabit, 2/5, 1.32)
+S3 HUKUM: TARIH OKUNAMIYOR
+S4 butun B1: sure +0.72*, ova_coken -0.55*, K_tuf +0.95*, oran_kapak +0.27, esik_kapak +0.05, E_tuf +0.42*, yamac_esik -0.20, yayinim_kat -0.82*
+S4 butun sapma: sure -0.44*, ova_coken +0.40*, K_tuf -0.71*, oran_kapak -0.24, esik_kapak -0.03, E_tuf -0.22, yamac_esik -0.03, yayinim_kat +0.29
+S4 kuzey B1: sure +0.75*, ova_coken -0.23, K_tuf +0.96*, oran_kapak +0.57*, esik_kapak -0.12, E_tuf +0.22, yamac_esik +0.00, yayinim_kat -0.86*
+S4 kuzey sapma: sure -0.56*, ova_coken +0.21, K_tuf -0.85*, oran_kapak -0.41*, esik_kapak +0.09, E_tuf -0.18, yamac_esik -0.09, yayinim_kat +0.60*
+S4 guney B1: sure +0.71*, ova_coken -0.72*, K_tuf +0.93*, oran_kapak +0.08, esik_kapak -0.04, E_tuf +0.50*, yamac_esik -0.13, yayinim_kat -0.77*
+S4 guney sapma: sure -0.34*, ova_coken +0.43*, K_tuf -0.09, oran_kapak -0.24, esik_kapak -0.08, E_tuf -0.19, yamac_esik -0.04, yayinim_kat -0.23
+S4 coken ova: guneyde alcalma farki -75 % (tek yonlu permutasyon p 0.0002) -> ONEMLI

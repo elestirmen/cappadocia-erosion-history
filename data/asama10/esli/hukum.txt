@@ -1,0 +1,28 @@
+E1 TARIH: tam takim 18 / 18 ['U03', 'U05', 'U09', 'U10', 'U15', 'U20', 'U25', 'U27', 'U29', 'U33', 'U34', 'U41', 'U49', 'U54', 'U58', 'U60', 'U69', 'U71']
+  M1: dogru 37/54 = 0.69 [0.54, 0.81], p x 4 0.0024 | tarih basina E 13/18, O 13/18, G 11/18 | 5,2'ye karsi otekiler 0.76
+  M2: dogru 35/54 = 0.65 [0.48, 0.81], p x 4 0.0024 | tarih basina E 12/18, O 11/18, G 12/18 | 5,2'ye karsi otekiler 0.72
+  M3: dogru 36/54 = 0.67 [0.50, 0.81], p x 4 0.0008 | tarih basina E 15/18, O 10/18, G 11/18 | 5,2'ye karsi otekiler 0.80
+  M4: dogru 34/54 = 0.63 [0.44, 0.81], p x 4 0.0096 | tarih basina E 13/18, O 11/18, G 10/18 | 5,2'ye karsi otekiler 0.70
+  HUKUM E1: KISMEN ['M1', 'M2', 'M3', 'M4']
+  ayni ayar, tarih G - O: sapma ortancasi 1.13; 5/5 icinde kalan cift 0/18
+  ayni ayar, tarih O - E: sapma ortancasi 2.21; 5/5 icinde kalan cift 0/18
+  ayni ayar, tarih G - E: sapma ortancasi 3.34; 5/5 icinde kalan cift 0/18
+  yeni kosularda gercek araziyle 5/5 gecen: []
+E2 OVA (8 cift): guneyde alcalma coken / sabit - 1 ortanca -59% [-62, -53], Wilcoxon p 0.0078 -> ONEMLI
+uye tarih  sabit  coken  fark  sapma_sabit  sapma_coken  butun_sapma_sabit  butun_sapma_coken  gecen_sabit  gecen_coken
+U49     E  50.59  21.42 -0.58         1.01         1.59               0.49               1.29            4            2
+U20     G  66.23  34.15 -0.48         1.84         0.77               0.75               0.68            4            4
+U60     E  56.48  23.31 -0.59         1.21         1.76               0.72               1.33            4            2
+U03     G  48.38  18.62 -0.62         1.63         2.17               1.07               1.66            2            2
+U33     O  42.74  15.40 -0.64         0.68         1.36               1.18               1.85            2            1
+U05     G  46.87  18.81 -0.60         1.35         2.13               1.22               2.17            2            0
+U41     O  87.67  49.06 -0.44         2.65         1.86               1.81               1.23            1            1
+U58     E  54.91  21.51 -0.61         1.98         1.98               1.32               1.55            2            2
+E3 KAPAK KALINLIGI: SONUC KAPAK KALINLIGINA BAGLI | 5/5 gecen yok
+uye  kapak  gecen  gecen_yeni  sapma  sapma_yeni  B1_yeni  B2_yeni  B3_yeni  B4_yeni  B5_yeni
+U49     20      4           2   0.49        1.57     1.56    -0.24     0.31     0.82     1.29
+U49     55      4           4   0.49        0.74     0.92     0.05     0.22     1.18     0.81
+U20     20      4           3   0.68        0.58     0.95    -0.12     0.16     0.87     1.00
+U20     55      4           4   0.68        1.05     0.81     0.08     0.25     0.70     0.86
+U60     20      4           1   0.72        1.77     1.66    -0.27     0.35     0.83     1.38
+U60     55      4           4   0.72        0.70     0.98     0.02     0.23     1.30     0.83

@@ -1,0 +1,19 @@
+H1 bolge 0: denenen 103 disk, ogrenilen 234 disk (>= 4 km uzak); yayilim 9.7 - 16.0 m; %90 araliga dusen 0.95
+H1 bolge 1: denenen 40 disk, ogrenilen 316 disk (>= 4 km uzak); yayilim 9.0 - 16.2 m; %90 araliga dusen 0.93
+H1 bolge 2: denenen 85 disk, ogrenilen 292 disk (>= 4 km uzak); yayilim 8.5 - 16.3 m; %90 araliga dusen 0.92
+H1 bolge 3: denenen 73 disk, ogrenilen 276 disk (>= 4 km uzak); yayilim 8.2 - 15.6 m; %90 araliga dusen 0.88
+H1 bolge 4: denenen 99 disk, ogrenilen 227 disk (>= 4 km uzak); yayilim 8.6 - 15.2 m; %90 araliga dusen 0.87
+H1 HAVUZ: 0.91 (400 disk) -> BAGIMSIZ DENETIMDE DE KALIBRE
+   destek (400 disk): 0-150 m: 400 disk, 10683 hucre, RMS 9.0 m; 150-300 m: 400 disk, 23655 hucre, RMS 9.7 m; 300-600 m: 400 disk, 50857 hucre, RMS 10.6 m; 600-1000 m: 310 disk, 53280 hucre, RMS 11.8 m; 1000-1500 m: 300 disk, 49610 hucre, RMS 13.6 m; 1500-2000 m: 200 disk, 34931 hucre, RMS 14.8 m; 2000-3100 m: 200 disk, 30622 hucre, RMS 16.7 m
+   2000-2500 m: 200 disk, 19195 hucre, ortanca -0.6, RMS 16.3 m
+   2500-3000 m: 102 disk, 10647 hucre, ortanca -1.1, RMS 17.0 m
+   3000-3800 m: 101 disk, 740 hucre, ortanca -3.2, RMS 23.1 m
+H2 merkez 57.6 km3; eksi fark (bugun > kurulan yuzey) olan alan 21%, sifir sayilmasa hacim 55.3 km3
+H2 vadi altinda eski yuzey 5 m daha alcak: butun 56.8, kuzey 41.9, guney 14.9 km3
+H2 vadi altinda eski yuzey 10 m daha alcak: butun 56.0, kuzey 41.2, guney 14.8 km3
+H2 vadi altinda eski yuzey 20 m daha alcak: butun 54.3, kuzey 39.8, guney 14.5 km3
+   platoya uzaklik 0-100 m: alan 36%, hacim 2%
+   platoya uzaklik 100-500 m: alan 30%, hacim 18%
+   platoya uzaklik 500-1000 m: alan 14%, hacim 20%
+   platoya uzaklik 1000-2000 m: alan 13%, hacim 34%
+   platoya uzaklik 2000-3100 m: alan 7%, hacim 25%

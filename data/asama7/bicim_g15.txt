@@ -1,0 +1,19 @@
+iki yuzeyin pencere olculeri (yeni alan): D2 ortanca mutlak fark 1.3 m, r 0.999; egim r 0.995; rolyef r 0.996
+F1 GLO-30, E2 (protokoldeki): egim_med n 4763 beceri -0.42 [-0.53, -0.31], pafta 2/8
+F1 GLO-30, E2 (protokoldeki): rolyef_l n 4763 beceri -0.22 [-0.29, -0.16], pafta 1/8
+   HUKUM: TASINMIYOR
+   komsu Damsa_guney egim_med: +0.52 [+0.43, +0.60]
+   komsu Karlik egim_med: +0.43 [+0.16, +0.60]
+   komsu Damsa_guney rolyef_l: +0.34 [+0.23, +0.46]
+   komsu Karlik rolyef_l: +0.50 [+0.32, +0.63]
+F3 GLO-30, E2 (protokoldeki), ana vadiye <= 1,5 km: egim_med egitim 446, sinama 1309: -0.05 [-0.25, +0.11]
+F3 GLO-30, E2 (protokoldeki), ana vadiye <= 1,5 km: rolyef_l egitim 446, sinama 1309: -0.23 [-0.38, -0.07]
+F1 GEM-15 + IHA, U: egim_med n 4619 beceri -0.30 [-0.42, -0.20], pafta 3/8
+F1 GEM-15 + IHA, U: rolyef_l n 4619 beceri -0.12 [-0.20, -0.06], pafta 2/8
+   HUKUM: TASINMIYOR
+   komsu Damsa_guney egim_med: +0.51 [+0.42, +0.59]
+   komsu Karlik egim_med: +0.40 [+0.10, +0.59]
+   komsu Damsa_guney rolyef_l: +0.39 [+0.28, +0.51]
+   komsu Karlik rolyef_l: +0.48 [+0.27, +0.62]
+F3 GEM-15 + IHA, U, ana vadiye <= 1,5 km: egim_med egitim 446, sinama 1300: -0.04 [-0.21, +0.11]
+F3 GEM-15 + IHA, U, ana vadiye <= 1,5 km: rolyef_l egitim 446, sinama 1300: -0.18 [-0.31, -0.05]
