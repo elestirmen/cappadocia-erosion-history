@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: If you use these data or this code, please cite this repository and the paper.
+message: If you use these data or this code, please cite this repository and the paper (preprint, https://doi.org/10.31223/X5VV7F).
 title: "How much was eroded, but not when: data and code"
 type: dataset
 authors:
@@ -9,3 +9,16 @@ authors:
     affiliation: Cappadocia University
 date-released: "2026-12-29"
 license: CC-BY-4.0
+references:
+  - type: generic
+    title: "How much was eroded, but not when: testing what valley form records in a dissected ignimbrite plateau (Cappadocia, Türkiye)"
+    authors:
+      - family-names: Arık
+        given-names: Ahmet Ertuğrul
+        orcid: https://orcid.org/0000-0002-7952-4311
+    year: 2026
+    doi: 10.31223/X5VV7F
+    url: https://doi.org/10.31223/X5VV7F
+    publisher:
+      name: EarthArXiv
+    notes: Preprint, not peer reviewed

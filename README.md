@@ -1,6 +1,6 @@
 # How much was eroded, but not when: data and code
 
-Data and code for the paper *How much was eroded, but not when: testing what valley form records in a dissected ignimbrite plateau (Cappadocia, Türkiye)* by Ahmet Ertuğrul Arık.
+Data and code for the paper *How much was eroded, but not when: testing what valley form records in a dissected ignimbrite plateau (Cappadocia, Türkiye)* by Ahmet Ertuğrul Arık. A preprint of the paper, not peer reviewed, is available on EarthArXiv: https://doi.org/10.31223/X5VV7F.
 
 The study rebuilds a plateau from its remnants, measures the rock removed below it, and tests whether the present form of the valleys also records when erosion began. This repository holds the rebuilt surface, the model inputs, the settings and measures of all 122 model runs, the result tables and the scripts.
 
